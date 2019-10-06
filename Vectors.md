@@ -1,4 +1,4 @@
-# Vectors
+# The Vector Class
 
 - [Properties](#properties)
 - [Constructors](#constructors)
