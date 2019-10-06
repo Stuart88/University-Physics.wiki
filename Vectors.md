@@ -42,7 +42,10 @@ Vector v1 = new Vector();
 ```
 
 ### 2D Vector
-Creates a new vector taking X and Y values as parameters
+Creates a new vector taking X and Y values as parameters. 
+
+**Note**: The  Z value of the vector is set automatically to 0. There are no purely 2D Vectors in University Physics.
+There are too many cases where 2D and 3D vectors find themselves overlapping, for example the [cross product](#cross) of two 2D vectors is intrinsically 3D.
 ```c#
 Vector v2 = new Vector(12, 100.45); 
 
