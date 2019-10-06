@@ -1,10 +1,23 @@
 # Vectors
 
-- [Properties](https://github.com/Stuart88/University-Physics/wiki/Vectors/#properties)
-- [Constructors](https://github.com/Stuart88/University-Physics/wiki/Vectors/#constructors)
+- [Properties](#properties)
+- [Constructors](#constructors)
   - [Default](#default)
-  - 2D Vector
-  - 3D Vector
+  - [2D Vector](#2d-vector)
+  - [3D Vector](#3d-vector)
+- [Methods](#methods)
+  - [Dot Product](#dot)
+  - [Cross Product](#cross)
+  - [NormaliseSelf](#normaliseself)
+  - [Normalised](#normalised)
+  - [AngleBetween](#anglebetween)
+- [Operators](#operators)
+  - [Addition ( + )](#addition)
+  - [Subtraction ( - )](#subtraction)
+  - [Multiplication ( * )](#multiplication)
+    - [Numerical](#numerical-multiplication)
+    - [Vector](#vector-multiplication)
+  - [Division ( / )](#division)
 
 ## Properties
 ```c#
@@ -42,4 +55,159 @@ Vector v3 = new Vector(12, 100.45 0.6);
 
 ## Methods
 
-### Dot 
+### Dot() 
+Computes the dot product between this `Vector` and any other `Vector`
+
+returns: `double`
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+double dotProduct = A.Dot(B);
+
+// ===> dotProduct = 2.0
+```
+
+### Cross()
+Computes the cross product between this `Vector` and any other `Vector`
+
+returns: `Vector`
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+Vector cross = A.Cross(B);
+
+// cross = new Vector(2, -2, 2);
+```
+
+### NormaliseSelf()
+Converts this vector into its normalised form
+
+returns: `void`
+```c#
+Vector A = new Vector(1, 1, 0);
+
+A.NormaliseSelf();
+
+// A = Vector(0.70710..., 0.70710..., 0)'
+```
+
+### Normalised()
+Returns the normalised form of this `Vector`
+
+returns: `Vector`
+```c#
+Vector A = new Vector(1, 1, 0);
+
+Vector normalised = A.Normalised();
+
+// normalised = Vector(0.70710..., 0.70710..., 0)
+```
+
+### AngleBetween()
+
+Calculates the angle between this `Vector` and any other `Vector`
+
+Defaults to angle in radians. Can specify degrees in second parameter
+
+returns: `double`
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+
+//Calculate angle in radians
+double angleRads = A.AngleBetween(B);
+// angleRads = 1.04666... (π/3)
+
+
+//Calculate angle in degrees
+double angleDegrees = A.AngleBetween(B, AngleType.Degrees);
+// angleDegrees = 60
+
+```
+
+## Operators
+
+### Addition
+Mathematical addition of two vectors
+
+returns: `Vector`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+Vector result = A + B;
+
+// result = Vector(1, 3, 2);
+
+```
+
+### Subtraction
+Mathematical subtraction of two vectors
+
+returns: `Vector`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+Vector result = A - B;
+
+// result = Vector(1, -1, -2);
+
+```
+
+### Multiplication
+
+#### **Numerical Multiplication** 
+
+Multiplies a vector by a given numerical value
+
+returns: `Vector`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+var x = 2; // int, double, float
+
+Vector result = A * x;
+// result = Vector(2, 2, 0);
+
+Vector result2 = x * A;
+// result2 = Vector(2, 2, 0);
+
+```
+
+#### **Vector Multiplication** 
+
+Returns the [Cross Product](#cross) between two vectors.
+
+returns: `Vector`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(0, 2, 2);
+
+Vector result = A * B;
+// result = new Vector(2, -2, 2);
+
+Vector result2 = B * A;
+// result2 = new Vector(-2, 2, -2);
+```
+
+### Division
+Mathematical division of the X, Y and Z values of a vector
+
+returns: `Vector`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+var x = 2; // int, double, float
+
+Vector result = A / x;
+
+// result = Vector(0.5, 0.5, 0);
+
+```
