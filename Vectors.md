@@ -34,7 +34,7 @@ double Z { get; set; }
 
 
 ### Default
-Creates new vector positioned at origin (0, 0, 0)
+Creates new vector positioned at the origin (0, 0, 0)
 ```c#
 Vector v1 = new Vector(); 
 
