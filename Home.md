@@ -5,5 +5,5 @@ University Physics is a physics simulation library for easily calculating values
 
 ## Documentation
 
-### [Vectors](https://github.com/Stuart88/University-Physics/wiki/Vectors)
+### [The Vector Class] (https://github.com/Stuart88/University-Physics/wiki/Vectors)
 ### [Mechanics](https://github.com/Stuart88/University-Physics/wiki/Mechanics)
