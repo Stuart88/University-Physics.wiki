@@ -8,9 +8,11 @@
 - [Methods](#methods)
   - [Dot Product](#dot)
   - [Cross Product](#cross)
-  - [NormaliseSelf](#normaliseself)
+  - [Normalise Self](#normaliseself)
   - [Normalised](#normalised)
-  - [AngleBetween](#anglebetween)
+  - [Angle Between](#anglebetween)
+  - [Absolute Value](#abs)
+  - [ToString](#tostring)
 - [Operators](#operators)
   - [Addition ( + )](#addition)
   - [Subtraction ( - )](#subtraction)
@@ -18,6 +20,8 @@
     - [Numerical](#numerical-multiplication)
     - [Vector](#vector-multiplication)
   - [Division ( / )](#division)
+  - [Equal ( == )](#equal)
+  - [Not Equal ( != )](#not-equal)
 
 ## Properties
 ```c#
@@ -128,6 +132,34 @@ double angleDegrees = A.AngleBetween(B, AngleType.Degrees);
 
 ```
 
+### Abs()
+
+Calculates the absolute value (magnitude) of the vector
+
+returns: `double`
+```c#
+Vector A = new Vector(1, 1, 0);
+
+double magnitude = A.Abs();
+
+// magnitude = 1.4142... (√2)
+
+```
+
+### ToString()
+
+Returns a string representation of the X, Y and Z values of the vector
+
+returns: `string`
+```c#
+Vector A = new Vector(1, 1, 0);
+
+string result = A.ToString();
+
+// result = "X: 1, Y: 1, Z: 0";
+
+```
+
 ## Operators
 
 ### Addition
@@ -209,5 +241,35 @@ var x = 2; // int, double, float
 Vector result = A / x;
 
 // result = Vector(0.5, 0.5, 0);
+
+```
+
+### Equal
+Tests for numerical equality between two vectors
+
+returns: `bool`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(1, 1, 0)
+
+bool result = A == B;
+
+// result = True;
+
+```
+
+### Not Equal
+Tests for numerical inequality between two vectors
+
+returns: `bool`
+
+```c#
+Vector A = new Vector(1, 1, 0);
+Vector B = new Vector(2, 2, 0)
+
+bool result = A != B;
+
+// result = True;
 
 ```
