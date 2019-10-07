@@ -2,6 +2,8 @@
 
 Source: [PhysicsObjectBase.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/PhysicsObjectBase.cs)
 
+namespace: `UniversityPhysics.PhysicsObjects`
+
 - [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
