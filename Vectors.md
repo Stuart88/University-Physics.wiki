@@ -2,6 +2,8 @@
 
 Source: [Vectors.cs](https://github.com/Stuart88/University-Physics/blob/master/Maths/Vectors.cs)
 
+namespace: `UniversityPhysics.Maths`
+
 - [Properties](#properties)
 - [Constructors](#constructors)
   - [Default](#default)
