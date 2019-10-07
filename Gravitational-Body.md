@@ -1,6 +1,6 @@
 # Gravitational Body
 
-Source: [Vectors.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/GravitationalBody.cs)
+Source: [GravitationalBody.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/GravitationalBody.cs)
 
 GravitationalBody is derived from the [PhysicsObjectBase](https://github.com/Stuart88/University-Physics/wiki/Physics-Object-Base) class.
 
