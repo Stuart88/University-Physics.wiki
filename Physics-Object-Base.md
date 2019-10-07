@@ -130,7 +130,7 @@ double period = Earth.RotationPeriod(Axis_Cartesian.Z, TimeMeasure.Hour);
 
 ### ToString() 
 
-Returns a string representation of the objecy
+Returns a string representation of the object
 
 returns: `string`
 ```c#
