@@ -4,6 +4,8 @@ Source: [PhysicsObjectBase.cs](https://github.com/Stuart88/University-Physics/bl
 
 namespace: `UniversityPhysics.PhysicsObjects`
 
+***
+
 - [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
