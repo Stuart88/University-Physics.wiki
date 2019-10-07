@@ -10,8 +10,8 @@ University Physics is a physics simulation library for easily calculating values
 ## Physics Objects
 ### [Physics Object Base](https://github.com/Stuart88/University-Physics/wiki/Physics-Object-Base)
 ### [Particle](https://github.com/Stuart88/University-Physics/wiki/Particle)
-### [Gravitational Body](https://github.com/Stuart88/University-Physics/wiki/Gravitational-Body)
 ## Astrophysics
 ### [Common Objects](https://github.com/Stuart88/University-Physics/wiki/Astrophysics-Common-Objects)
+### [Gravitational Body](https://github.com/Stuart88/University-Physics/wiki/Gravitational-Body)
 ## Mechanics
 ### [Basic Mechanics](https://github.com/Stuart88/University-Physics/wiki/Basic-Mechanics)
