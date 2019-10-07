@@ -4,6 +4,8 @@ Source: [Vectors.cs](https://github.com/Stuart88/University-Physics/blob/master/
 
 namespace: `UniversityPhysics.Maths`
 
+***
+
 - [Properties](#properties)
 - [Constructors](#constructors)
   - [Default](#default)
