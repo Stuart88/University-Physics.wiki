@@ -2,6 +2,12 @@
 
 Source: [GravitationalBody.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/GravitationalBody.cs)
 
+namespace: `UniversityPhysics.PhysicsObjects`
+
+
+***
+
+
 GravitationalBody is derived from the [PhysicsObjectBase](https://github.com/Stuart88/University-Physics/wiki/Physics-Object-Base) class.
 
 - [Properties](#properties)
