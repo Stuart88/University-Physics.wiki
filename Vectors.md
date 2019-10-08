@@ -20,14 +20,14 @@ namespace: `UniversityPhysics.Maths`
   - [Absolute Value](#abs)
   - [ToString](#tostring)
 - [Operators](#operators)
-  - [Addition ( + )](#addition)
-  - [Subtraction ( - )](#subtraction)
-  - [Multiplication ( * )](#multiplication)
+  - [Addition ( + )](#addition-operator--)
+  - [Subtraction ( - )](#subtraction-operator---)
+  - [Multiplication ( * )](#multiplication-operator--)
     - [Numerical](#numerical-multiplication)
     - [Vector](#vector-multiplication)
-  - [Division ( / )](#division)
-  - [Equal ( == )](#equal)
-  - [Not Equal ( != )](#not-equal)
+  - [Division ( / )](#division-operator--)
+  - [Equal ( == )](#equal-operator--)
+  - [Not Equal ( != )](#not-equal-operator--)
 
 ## Properties
 ```c#
@@ -171,7 +171,7 @@ string result = A.ToString();
 
 ## Operators
 
-### Addition
+### Addition `operator + `
 Mathematical addition of two vectors
 
 returns: `Vector`
@@ -186,7 +186,7 @@ Vector result = A + B;
 
 ```
 
-### Subtraction
+### Subtraction `operator - `
 Mathematical subtraction of two vectors
 
 returns: `Vector`
@@ -201,7 +201,7 @@ Vector result = A - B;
 
 ```
 
-### Multiplication
+### Multiplication `operator * `
 
 #### **Numerical Multiplication** 
 
@@ -238,7 +238,8 @@ Vector result2 = B * A;
 // result2 = new Vector(-2, 2, -2);
 ```
 
-### Division
+### Division `operator / `
+
 Mathematical division of the X, Y and Z values of a vector
 
 returns: `Vector`
@@ -253,7 +254,7 @@ Vector result = A / x;
 
 ```
 
-### Equal
+### Equal `operator == `
 Tests for numerical equality between two vectors
 
 returns: `bool`
@@ -268,7 +269,8 @@ bool result = A == B;
 
 ```
 
-### Not Equal
+### Not Equal `operator != `
+
 Tests for numerical inequality between two vectors
 
 returns: `bool`
