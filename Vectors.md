@@ -61,7 +61,7 @@ Vector v2 = new Vector(12, 100.45);
 ### 3D Vector
 Creates a new vector taking X, Y and Z values as parameters
 ```c#
-Vector v3 = new Vector(12, 100.45 0.6);
+Vector v3 = new Vector(12, 100.45, 0.6);
 
 // ===> (12, 100.45, 0.6)
 ```
