@@ -69,7 +69,7 @@ Finds the time to complete a full orbit about a gravitational body at a given or
 
 Returns orbit time using desired time format, specified via `timeMeasure` parameter
 
-returns: `Vector`
+returns: `double`
 ```c#
 
 GravitationalBody earth = CommonAstroObjects.Earth;
