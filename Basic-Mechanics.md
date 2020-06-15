@@ -2,7 +2,7 @@
 
 #### Basic Mechanics provides a set of extension methods for basic mechanics calculations
 
-Source: [Vectors.cs](https://github.com/Stuart88/University-Physics/blob/master/Mechanics/BasicMechanics.cs)
+Source: [BasicMechanics.cs](https://github.com/Stuart88/University-Physics/blob/master/University%20Physics/Mechanics/BasicMechanics.cs)
 
 namespace: `UniversityPhysics.Mechanics`
 
