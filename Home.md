@@ -7,6 +7,7 @@ University Physics is a physics simulation library for easily calculating values
 
 ## Maths
 #### [The Vector Class](https://github.com/Stuart88/University-Physics/wiki/Vectors)
+#### [The Complex Number Class](https://github.com/Stuart88/University-Physics/wiki/Complex-Numbers)
 ## Physics Objects
 #### [The Physics Object Base Class](https://github.com/Stuart88/University-Physics/wiki/Physics-Object-Base)
 #### [The Particle Class](https://github.com/Stuart88/University-Physics/wiki/Particle)
