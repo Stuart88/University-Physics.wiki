@@ -1,6 +1,6 @@
 # Gravitational Body
 
-Source: [GravitationalBody.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/GravitationalBody.cs)
+Source: [GravitationalBody.cs](https://github.com/Stuart88/University-Physics/blob/master/University%20Physics/PhysicsObjects/GravitationalBody.cs)
 
 namespace: `UniversityPhysics.PhysicsObjects`
 
