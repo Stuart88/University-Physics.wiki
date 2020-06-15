@@ -2,7 +2,7 @@
 
 #### Particle is derived from the [PhysicsObjectBase](https://github.com/Stuart88/University-Physics/wiki/Physics-Object-Base) class.
 
-Source: [Vectors.cs](https://github.com/Stuart88/University-Physics/blob/master/PhysicsObjects/Particle.cs)
+Source: [Particle.cs](https://github.com/Stuart88/University-Physics/blob/master/University%20Physics/PhysicsObjects/Particle.cs)
 
 namespace: `UniversityPhysics.PhysicsObjects`
 
