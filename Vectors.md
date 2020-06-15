@@ -1,6 +1,6 @@
 # The Vector Class
 
-Source: [Vector.cs](https://github.com/Stuart88/University-Physics/blob/master/Maths/Vector.cs)
+Source: [Vector.cs](https://github.com/Stuart88/University-Physics/blob/master/University%20Physics/Maths/Vector.cs)
 
 namespace: `UniversityPhysics.Maths`
 
