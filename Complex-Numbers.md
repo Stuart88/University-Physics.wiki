@@ -33,8 +33,6 @@ public double Conjugate { get; }
 ## Constructors
 
 ```c#
-ComplexNumber()
-
 ComplexNumber(double realPart, double imagPart)
 ```
 
