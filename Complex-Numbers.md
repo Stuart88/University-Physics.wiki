@@ -9,8 +9,7 @@ namespace: `UniversityPhysics.Maths`
 - [Properties](#properties)
 - [Constructors](#constructors)
 - [Methods](#methods)
-  - [Get Conjugate](#getconjugate)
-  - [Conjugate](#conjugate)
+  - [ToPower](#topower)
 - [Overrides](#overrides)
   - [ToString](#tostring)
 - [Operators](#operators)
@@ -24,10 +23,11 @@ namespace: `UniversityPhysics.Maths`
 ## Properties
 
 ```c#
-public double Magnitude { get; }
-public double Phase { get; }
 public double RealPart { get; set; }
 public double ImaginaryPart { get; set; }
+public double Magnitude { get; }
+public double Phase { get; }
+public double Conjugate { get; }
 ```
 
 ## Constructors
@@ -40,38 +40,31 @@ ComplexNumber(double realPart, double imagPart)
 
 ## Methods
 
-### GetConjugate() 
+### ToPower() 
 
 ```c# 
-ComplexNumber GetConjugate()
+ComplexNumber ToPower(double p)
 ```
 
-Returns the conjugate of this complex number
+Returns the value of this complex number raised to the given value p.
+
+Values raised to the power 0 will return (1 + 0i)
 
 returns: `ComplexNumber`
 ```c#
-ComplexNumber A = new ComplexNumber(5, 1);
+ComplexNumber A = new ComplexNumber(1, 2);
 
-ComplexNumber conjugateA = A.GetConjugate();
+ComplexNumber result = A.ToPower(2);
 
-// ===> conjugateA = "5-1i"
-```
+// ===> result = "-3+4i"
 
-### Conjugate()
+ComplexNumber result2 = A.ToPower(0);
 
-```c# 
-void Conjugate()
-```
+// ===> result2 = "1+0i"
 
-Conjugates the current complex number
+ComplexNumber resul3t = A.ToPower(-2);
 
-returns: `void`
-```c#
-ComplexNumber A = new ComplexNumber(5, 1);
-
-A.Conjugate();
-
-// ===> A = "5-1i"
+// ===> result3 = "-3/25 - 4i/25"
 ```
 
 ## Overrides
